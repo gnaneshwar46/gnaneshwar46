@@ -1,16 +1,13 @@
-## Hi there 👋
+## About
 
-<!--
-**gnaneshwar46/gnaneshwar46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics graduate preparing for a PhD in astrophysics, with interests in galaxy evolution, SMBH-host galaxy co-evolution, and observational studies using large astronomical surveys. My work focuses in reproducible, Python based analysis of survey data, with recent projects using the NASA-Sloan Atlas to study galaxy scaling relations and structural dependencies.
 
-Here are some ideas to get you started:
+## Research Interests
+- Galaxy evolution and structure
+- SMBH-host galaxy scaling relations
+- Observational astrophysics and survey data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+- Python (Numpy, pandas, matplotlib)
+- Statistical data analysis
+- Reproducible research workflows
